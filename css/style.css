@@ -1,0 +1,312 @@
+/* =========================
+   Global
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", sans-serif;
+    background: #f3f6fb;
+    min-height: 100vh;
+    color: #222;
+}
+
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 50px;
+}
+
+/* =========================
+   首頁 Header
+========================= */
+
+.hero {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.hero h1 {
+    color: #0078D4;
+    font-size: 56px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    color: #666;
+    font-size: 18px;
+}
+
+/* =========================
+   首頁 六大分類
+========================= */
+
+.main-menu {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 30px;
+
+    max-width: 1200px;
+
+    margin: 0 auto;
+}
+
+/* 主卡片 */
+
+.main-card {
+    background: white;
+
+    min-height: 220px;
+
+    border-radius: 20px;
+
+    text-decoration: none;
+
+    color: #222;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+
+    transition: all 0.3s ease;
+}
+
+/* 徹底移除超連結底線 */
+
+.main-card,
+.main-card:link,
+.main-card:visited,
+.main-card:hover,
+.main-card:active {
+    text-decoration: none;
+}
+
+.main-card:hover {
+    transform: translateY(-8px);
+
+    background: linear-gradient(
+        135deg,
+        #0078D4,
+        #3ea6ff
+    );
+
+    color: white;
+
+    box-shadow: 0 15px 30px rgba(0, 120, 212, 0.3);
+}
+
+.main-card h2 {
+    font-size: 22px;
+    margin-bottom: 10px;
+    text-decoration: none;
+}
+
+.main-card p {
+    font-size: 14px;
+    color: #666;
+    text-decoration: none;
+}
+
+.main-card:hover p {
+    color: white;
+}
+
+/* =========================
+   分類頁 Header
+========================= */
+
+.page-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.page-header h1 {
+    color: #0078D4;
+    font-size: 56px;
+}
+
+.page-header .subtitle {
+    margin-top: 10px;
+    color: #666;
+    font-size: 18px;
+}
+
+/* =========================
+   子分類卡片
+========================= */
+
+.category-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 30px;
+
+    max-width: 1200px;
+
+    margin: 0 auto;
+}
+
+.category-card {
+
+    background: white;
+
+    min-height: 200px;
+
+    border-radius: 20px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+
+    transition: all 0.3s ease;
+
+    cursor: pointer;
+
+    /* 移除超連結樣式 */
+    text-decoration: none;
+    color: #222;
+}
+
+/* 所有狀態都不顯示底線 */
+.category-card:link,
+.category-card:visited,
+.category-card:hover,
+.category-card:active {
+    text-decoration: none;
+}
+
+/* 標題 */
+.category-card h1,
+.category-card h2,
+.category-card h3 {
+    font-size: 28px;
+    margin-bottom: 10px;
+    color: #7f7e7e;
+    text-decoration: none;
+}
+
+/* 說明文字 */
+.category-card p {
+    font-size: 14px;
+    color: #666;
+    text-decoration: none;
+}
+
+/* Hover 效果 */
+.category-card:hover {
+    background: #0078D4;
+
+    color: white;
+
+    transform: translateY(-8px);
+}
+
+.category-card:hover h1,
+.category-card:hover h2,
+.category-card:hover h3,
+.category-card:hover p {
+    color: white;
+}
+
+.series-title {
+    font-size: 1.6rem;
+    font-weight: 700;
+
+    color: #002d6d;
+
+    border-bottom: 3px solid #0078d4;
+
+    padding-bottom: 8px;
+
+    margin-top: 45px;
+    margin-bottom: 16px;
+}
+
+
+/* =========================
+   返回按鈕
+========================= */
+
+.back-btn {
+    display: inline-block;
+
+    margin-bottom: 40px;
+
+    text-decoration: none;
+
+    color: #0078D4;
+
+    font-size: 16px;
+
+    font-weight: 600;
+}
+
+.back-btn:hover {
+    text-decoration: underline;
+}
+
+/* =========================
+   Tablet
+========================= */
+
+@media (max-width: 992px) {
+
+    .main-menu {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .category-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* =========================
+   Mobile
+========================= */
+
+@media (max-width: 768px) {
+
+    .container {
+        padding: 25px;
+    }
+
+    .hero h1,
+    .page-header h1 {
+        font-size: 38px;
+    }
+
+    .main-menu {
+        grid-template-columns: 1fr;
+    }
+
+    .category-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .main-card h2 {
+        font-size: 20px;
+    }
+
+    .category-card h3 {
+        font-size: 22px;
+    }
+}

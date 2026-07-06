@@ -1,0 +1,56 @@
+.device-card {
+
+    background: white;
+
+    border-radius: 15px;
+
+    margin-bottom: 20px;
+
+    box-shadow: 0 4px 15px rgba(0,0,0,.08);
+
+    overflow: hidden;
+}
+
+.device-header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 20px 25px;
+
+    cursor: pointer;
+
+    font-size: 24px;
+
+    font-weight: 600;
+}
+
+.toggle-btn {
+
+    border: none;
+
+    background: none;
+
+    font-size: 24px;
+
+    cursor: pointer;
+
+    color: #0078D4;
+}
+
+.device-content {
+
+    display: none;
+
+    padding: 0 25px 25px;
+
+    border-top: 1px solid #eee;
+}
+
+.device-content p {
+
+    margin-top: 12px;
+}
